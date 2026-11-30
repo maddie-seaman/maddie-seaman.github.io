@@ -171,6 +171,11 @@
    justify-content: space-evenly
 
 }
+.corner{
+   height: 154px;
+   width: 210px;
+   aspect-ratio: 11/15;
+}
 
  .tabbackground {
   width: 100vw;
