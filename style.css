@@ -111,10 +111,27 @@
  }
     
  .yellow {
-  background-color: rgb(223, 219, 200)
-  
+  display: inline-block;
+  position: relative;
  }
 
+ .yellow img + .yellow-content {
+   position: absolute;
+   top: 0;
+   width: 100%;
+   height: 100%;
+ }
+
+ .yellow-content {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+ }
+ .yellow2 {
+   background-color: rgb(223, 219, 200);
+   width: 100%;
+   height: 100%;
+ }
 
  .callbutton {
     color: rgb(187, 126, 124);
@@ -171,10 +188,14 @@
    justify-content: space-evenly
 
 }
+.layout2 {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: space-evenly
+}
 .corner{
-   height: 154px;
-   width: 210px;
-   aspect-ratio: 11/15;
+   width: 100vw;
 }
 
  .tabbackground {
@@ -188,11 +209,12 @@
   justify-content: center;
   gap: 150px;
  }
- .titles{
+ .titles {
    text-align: center;
    font-family: "Open Sans";
    color: rgba(30, 30, 30, 1); 
    margin: 0px;
+   
  }
  .tabs {
    display: flex;
@@ -282,6 +304,33 @@ background: rgba(121, 113, 82, 0.40);
 
 
 }
+.swordcontainer {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+
+}
+.rightsword {
+   display: flex;
+   justify-content: flex-end;
+}
+.aboutme {
+   text-align: center;
+    font-family: "Open Sans";
+   color: rgba(30, 30, 30, 1); 
+   
+}
+.aboutme2 {
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+   font-family: "Open Sans";
+   color: rgba(30, 30, 30, 1); 
+   font-size: 32px;
+   max-width: 70%;
+}
 @media screen and (min-width:768px) {
    .hamburger {
       display: none;
@@ -313,4 +362,5 @@ background: rgba(121, 113, 82, 0.40);
     flex-direction: row;
     gap: 2.5rem;
    } 
+   
 }
